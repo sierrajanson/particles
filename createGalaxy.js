@@ -122,11 +122,6 @@ export function renderGalaxies(ctx, delta, galaxyPositions) {
     const galaxySize = 3 //specialGalaxy ? (3*window.scrollY*0.05) +3: 3
     const otherGalaxyRate = window.scrollY*0.05 + 1;
     // const translator = g==specialGalaxy? 0 : -window.scrollY*5
-    ctx.fillStyle = "rgba(0,0,0,0.6)";
-    ctx.fillRect(center_x - a/2, center_y - b/2, a/otherGalaxyRate,b/otherGalaxyRate);
-    ctx.fillStyle = "rgba(0, 0, 0, 0.6)";
-    ctx.fillRect(center_x - a/2, center_y - b/2, a/otherGalaxyRate,b/otherGalaxyRate);
-    ctx.shadowColor = 'transparent'
     const multiplier = g%2==0 ? 1 : -1 // determines direction of rotation
     // can vary delta
     for (let i = 0; i < galaxyPositions[g].length; i++) {
